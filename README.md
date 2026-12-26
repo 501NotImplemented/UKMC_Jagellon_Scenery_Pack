@@ -11,6 +11,17 @@ Jagellon (Черляни, Cherliany) airfield, Lviv Region, Ukraine, for **X-Pla
 
 Do not use this scenery for real-world navigation.
 
+## About the airfield
+
+Jagellon lies by the village of Cherliany, 5 km south-east of Horodok and 26 km from Lviv, on the site of the former Cherliany (Horodok) air base.
+
+- **Air base.** An airfield was already under construction here in June 1941. After the war it was a Soviet base for fighters and later bombers: the 230th Bomber Aviation Regiment flew the Tu-2, Il-28, Yak-28 and Su-24 from here between 1951 and 1992. The last regiment, the 69th with Su-24M, was disbanded in 2000, and the buildings stood empty for years.
+- **Civil airfield.** It was later reopened for private and sport flying, with a flying school and a parachute club, under the name of King Władysław II Jagiełło (Jogaila), who often stayed at his estate in Horodok.
+
+The original runway was about 2.5 km long. Today's runway 13/31 uses 1200 m of it, and the rest is closed.
+
+Sources, in Ukrainian: Wikipedia on the [airfield](https://uk.wikipedia.org/wiki/%D0%A7%D0%B5%D1%80%D0%BB%D1%8F%D0%BD%D0%B8_%28%D0%B0%D0%B5%D1%80%D0%BE%D0%B4%D1%80%D0%BE%D0%BC%29) and the [air base](https://uk.wikipedia.org/wiki/%D0%A7%D0%B5%D1%80%D0%BB%D1%8F%D0%BD%D0%B8_%28%D0%B0%D0%B2%D1%96%D0%B0%D0%B1%D0%B0%D0%B7%D0%B0%29), the [airfield's own site](http://www.jagellon.com/history-cherlany-airbase), [Radio Svoboda, 2016](https://www.radiosvoboda.org/a/27938653.html). They describe the airfield as it was before 2022.
+
 ## Screenshots
 
 ![Airfield from the air: apron, hangars, hotel and the lake behind them](docs/overview.jpg)
