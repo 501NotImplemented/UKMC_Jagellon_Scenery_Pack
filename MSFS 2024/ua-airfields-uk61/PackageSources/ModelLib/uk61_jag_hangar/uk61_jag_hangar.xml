@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo version="1.1" guid="{deae02e4-d1c3-59e3-97e7-c72fcb23d7cd}">
+	<LODS>
+		<LOD minSize="0" modelFile="uk61_jag_hangar_LOD0.gltf"/>
+	</LODS>
+</ModelInfo>

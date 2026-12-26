@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo version="1.1" guid="{95cf93b0-1baa-5876-a7df-d59b0319821d}">
+	<LODS>
+		<LOD minSize="0" modelFile="uk61_jag_tent_LOD0.gltf"/>
+	</LODS>
+</ModelInfo>

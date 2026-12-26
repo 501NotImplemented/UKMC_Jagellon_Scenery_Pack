@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo version="1.1" guid="{7c166a30-9a13-5929-9e1f-6e926375afd2}">
+	<LODS>
+		<LOD minSize="0" modelFile="uk61_jag_pipes_LOD0.gltf"/>
+	</LODS>
+</ModelInfo>
