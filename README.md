@@ -53,17 +53,17 @@ Some aircraft in the MSFS pictures are parked there by the simulator and are not
 
 ## Install
 
-Download the file for your simulator from the [latest release](https://github.com/501NotImplemented/UK61_Jagellon_Scenery_Pack/releases/latest).
+Download the file for your simulator from the [latest release](https://github.com/501NotImplemented/UKMC_Jagellon_Scenery_Pack/releases/latest).
 
 ### X-Plane 12
 
-1. Unpack the `Jagellon_Scenery_Pack` folder from `UK61_Jagellon_XPlane12_<version>.zip` into `X-Plane 12/Custom Scenery`.
+1. Unpack the `Jagellon_Scenery_Pack` folder from `UKMC_Jagellon_XPlane12_<version>.zip` into `X-Plane 12/Custom Scenery`.
 2. Install [UA_Airfields_Library](https://github.com/501NotImplemented/UA_Airfields_Library/releases/latest) 1.0.0 or newer (2.1 GB), also into `Custom Scenery`.
 3. Restart X-Plane. In `scenery_packs.ini` keep the airfield above simHeaven, orthophotos and meshes.
 
 ### MSFS 2024
 
-1. Unpack the `uaairfields-airport-uk61` folder from `UK61_Jagellon_MSFS2024_<version>.zip` into the `Community` folder.
+1. Unpack the `uaairfields-airport-uk61` folder from `UKMC_Jagellon_MSFS2024_<version>.zip` into the `Community` folder.
 2. Restart the simulator and look for **UK61** on the map. No libraries are needed.
 
 If you have an older copy of the folder, replace it completely.
