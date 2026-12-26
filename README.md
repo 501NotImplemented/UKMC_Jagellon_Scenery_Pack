@@ -1,10 +1,10 @@
-# UK61 Jagellon Scenery
+# UKMC Jagellon Scenery
 
 Jagellon (Черляни, Cherliany) airfield, Lviv Region, Ukraine, for **X-Plane 12** and **Microsoft Flight Simulator 2024**: the control tower, four arched hangars, the operations building, the hotel and the pipe stacks on the closed part of the runway, modelled for this airfield.
 
 | | |
 |---|---|
-| Code | UK61 |
+| Code | UKMC |
 | Position | 49.735 N, 23.677 E, 883 ft |
 | Runways | 13/31 asphalt, 1201 x 30 m; 13R/31L grass, 1423 x 60 m |
 | Stands | A1–A10 on the apron, 1–5 on the grass and by the hangars, 4 at the hangar doors |
