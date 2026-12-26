@@ -66,6 +66,8 @@ Download the file for your simulator from the [latest release](https://github.co
 1. Unpack the `uaairfields-airport-uk61` folder from `UKMC_Jagellon_MSFS2024_<version>.zip` into the `Community` folder.
 2. Restart the simulator and look for **UK61** on the map. No libraries are needed.
 
+> **MSFS uses the wrong code for this airfield.** The correct code is **UKMC**, but MSFS 2024 gives it to Korniyivka, a small airfield in Kyiv Region, and lists Jagellon as `UK61`. An add-on cannot rename an airfield whose code is already in the simulator, so the MSFS version keeps `UK61`. In X-Plane 12 the code is UKMC.
+
 If you have an older copy of the folder, replace it completely.
 
 ## Differences in the MSFS version
