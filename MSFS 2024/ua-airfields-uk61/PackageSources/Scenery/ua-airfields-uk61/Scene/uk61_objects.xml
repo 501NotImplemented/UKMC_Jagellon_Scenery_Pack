@@ -253,6 +253,62 @@
 		<Vertex lat="49.7319235753" lon="23.6836045828"/>
 		<Vertex lat="49.7320784754" lon="23.6833930494"/>
 	</Polygon>
+	<Polygon displayName="uk61 flat 0" altitude="271.400">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{830BBC6B-ED96-5D14-9AA0-6002DA3F0963}"/>
+		<Attribute name="FlattenMode" guid="{065E9D4D-6984-4D2A-91FD-3C33C4F53B22}" type="UINT8" value="1"/>
+		<Attribute name="FlattenFalloff" guid="{5548FDB5-2267-4328-8E6F-FD0A45ADEC8F}" type="FLOAT32" value="10.00"/>
+		<Attribute name="ForceElevation" guid="{9460843D-964B-4E45-AC49-634856FB6E1C}" type="UINT8" value="1"/>
+		<Vertex lat="49.7332326162" lon="23.6815962296"/>
+		<Vertex lat="49.7332326162" lon="23.6819853796"/>
+		<Vertex lat="49.7330349862" lon="23.6822633496"/>
+		<Vertex lat="49.7327115962" lon="23.6822911396"/>
+		<Vertex lat="49.7325499062" lon="23.6821799596"/>
+		<Vertex lat="49.7324960062" lon="23.6818463996"/>
+		<Vertex lat="49.7325499062" lon="23.6815684396"/>
+		<Vertex lat="49.7327115962" lon="23.6811792896"/>
+		<Vertex lat="49.7328553262" lon="23.6811792896"/>
+		<Vertex lat="49.7330888862" lon="23.6814016596"/>
+	</Polygon>
+	<Polygon displayName="uk61 flat 1" altitude="270.820">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{1E9F8174-089D-5043-BE42-CEF9C3246D3F}"/>
+		<Attribute name="FlattenMode" guid="{065E9D4D-6984-4D2A-91FD-3C33C4F53B22}" type="UINT8" value="1"/>
+		<Attribute name="FlattenFalloff" guid="{5548FDB5-2267-4328-8E6F-FD0A45ADEC8F}" type="FLOAT32" value="6.00"/>
+		<Attribute name="ForceElevation" guid="{9460843D-964B-4E45-AC49-634856FB6E1C}" type="UINT8" value="1"/>
+		<Vertex lat="49.7341997862" lon="23.6846331396"/>
+		<Vertex lat="49.7344670362" lon="23.6842487396"/>
+		<Vertex lat="49.7343630562" lon="23.6840756896"/>
+		<Vertex lat="49.7340958062" lon="23.6844600896"/>
+	</Polygon>
+	<Polygon displayName="uk61 flat 2" altitude="271.240">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{8B41FDCD-4CED-57BA-B52A-88EED0F50DEC}"/>
+		<Attribute name="FlattenMode" guid="{065E9D4D-6984-4D2A-91FD-3C33C4F53B22}" type="UINT8" value="1"/>
+		<Attribute name="FlattenFalloff" guid="{5548FDB5-2267-4328-8E6F-FD0A45ADEC8F}" type="FLOAT32" value="6.00"/>
+		<Attribute name="ForceElevation" guid="{9460843D-964B-4E45-AC49-634856FB6E1C}" type="UINT8" value="1"/>
+		<Vertex lat="49.7327876862" lon="23.6830797296"/>
+		<Vertex lat="49.7330045462" lon="23.6827835796"/>
+		<Vertex lat="49.7327902362" lon="23.6824079496"/>
+		<Vertex lat="49.7325733762" lon="23.6827040996"/>
+	</Polygon>
+	<Polygon displayName="uk61 flat 3" altitude="271.150">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{EF8B22D1-9C63-5780-BC37-0A968A23283D}"/>
+		<Attribute name="FlattenMode" guid="{065E9D4D-6984-4D2A-91FD-3C33C4F53B22}" type="UINT8" value="1"/>
+		<Attribute name="FlattenFalloff" guid="{5548FDB5-2267-4328-8E6F-FD0A45ADEC8F}" type="FLOAT32" value="6.00"/>
+		<Attribute name="ForceElevation" guid="{9460843D-964B-4E45-AC49-634856FB6E1C}" type="UINT8" value="1"/>
+		<Vertex lat="49.7324619962" lon="23.6835517996"/>
+		<Vertex lat="49.7326788562" lon="23.6832556496"/>
+		<Vertex lat="49.7324645562" lon="23.6828800296"/>
+		<Vertex lat="49.7322476962" lon="23.6831761696"/>
+	</Polygon>
+	<Polygon displayName="uk61 flat 4" altitude="270.710">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{E85BBFF3-9329-591D-A96F-63AC2243E401}"/>
+		<Attribute name="FlattenMode" guid="{065E9D4D-6984-4D2A-91FD-3C33C4F53B22}" type="UINT8" value="1"/>
+		<Attribute name="FlattenFalloff" guid="{5548FDB5-2267-4328-8E6F-FD0A45ADEC8F}" type="FLOAT32" value="6.00"/>
+		<Attribute name="ForceElevation" guid="{9460843D-964B-4E45-AC49-634856FB6E1C}" type="UINT8" value="1"/>
+		<Vertex lat="49.7321282362" lon="23.6839737596"/>
+		<Vertex lat="49.7322898662" lon="23.6837530296"/>
+		<Vertex lat="49.7320788362" lon="23.6833831396"/>
+		<Vertex lat="49.7319171962" lon="23.6836038696"/>
+	</Polygon>
 	<Polygon displayName="uk61 bare 0" altitude="271.120">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{8028078E-0D13-56A7-92C7-FA7C91E22A83}"/>
 		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>

@@ -81,6 +81,7 @@ The MSFS version is generated from the X-Plane one, so the layout is the same. S
 | Forests, bushes and single trees | MSFS vegetation of a similar kind; the exact trees differ |
 | Lights and lit windows of the buildings | MSFS lights at the same points and lit windows, on at night |
 | Glass that is lit at night is transparent by day | Dark opaque glass, because MSFS does not light a transparent pane |
+| Flat ground under the buildings | The MSFS terrain is uneven here, so since 1.0.1 the package levels it under the hangars, the tower, the operations building, the tent and the hotel |
 | Layout drawn over Esri World Imagery | The whole layout is moved 7.7 m west and 3.9 m south to match the MSFS aerial imagery |
 
 Not carried over: the rows of parked cars by the hotel, two rubbish bins, a baggage dolly, one small outbuilding, the ruined building and the worn tracks in the grass. Taxi routes for AI and ATC are included but have not been tested.
